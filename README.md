@@ -26,6 +26,8 @@ consumed by something. Not `tsc`-green, not a passing build with no user.
 
 ## Start here
 
+[Work calendar](https://github.com/ghostON3/ghostON3/blob/master/CALENDAR.md) · Browse completed work by date.
+
 | Project | Language | What it is |
 |---|---|---|
 | [**social-toolkit**](https://github.com/ghostON3/social-toolkit) | Python | Read, understand and publish social content. DM harvesting into a structured corpus + a 12-platform posting facade. **91 tests, CI green.** |
